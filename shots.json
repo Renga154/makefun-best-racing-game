@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=title&seed=1" },
+  { "name": "2-final-lap.jpg", "query": "?shot=race&seed=1" },
+  { "name": "3-scorch.jpg", "query": "?shot=scorch&seed=1" },
+  { "name": "4-results.jpg", "query": "?shot=results&seed=1" }
+]
